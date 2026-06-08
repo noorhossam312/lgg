@@ -1,4 +1,4 @@
-# Form implementation generated from reading ui file 'C:/Users/artha/AppData/Local/Temp/MainxnFegC.ui'
+# Form implementation generated from reading ui file 'C:/Users/artha/AppData/Local/Temp/MainZHqMUG.ui'
 #
 # Created by: PyQt6 UI code generator 6.8.0
 #
@@ -7,54 +7,53 @@
 
 
 from PyQt6 import QtCore, QtGui, QtWidgets
-from PyQt6.QtWidgets import QWIDGETSIZE_MAX
+
 
 class Ui_Form(object):
     def setupUi(self, Form):
         Form.setObjectName("Form")
         Form.resize(640, 480)
-        Form.setMaximumSize(QWIDGETSIZE_MAX, QWIDGETSIZE_MAX)
-        Form.setStyleSheet("background-color: rgb(0, 127, 0);\n"
-"color: rgb(127, 0, 0);")
+        Form.setMaximumSize(QtCore.QSize(640, 480))
+        Form.setStyleSheet("")
         self.verticalLayout = QtWidgets.QVBoxLayout(Form)
         self.verticalLayout.setObjectName("verticalLayout")
         self.horizontalLayout = QtWidgets.QHBoxLayout()
         self.horizontalLayout.setObjectName("horizontalLayout")
-        self.textEdit = QtWidgets.QTextEdit(parent=Form)
-        self.textEdit.setEnabled(False)
+        self.lgg_balance = QtWidgets.QTextEdit(parent=Form)
+        self.lgg_balance.setEnabled(False)
         font = QtGui.QFont()
         font.setFamily("MS Shell Dlg 2")
-        self.textEdit.setFont(font)
-        self.textEdit.setStyleSheet("border: none;")
-        self.textEdit.setObjectName("textEdit")
-        self.horizontalLayout.addWidget(self.textEdit)
-        self.textEdit_2 = QtWidgets.QTextEdit(parent=Form)
-        self.textEdit_2.setEnabled(False)
-        self.textEdit_2.setStyleSheet("border: none;")
-        self.textEdit_2.setObjectName("textEdit_2")
-        self.horizontalLayout.addWidget(self.textEdit_2)
-        self.textEdit_3 = QtWidgets.QTextEdit(parent=Form)
-        self.textEdit_3.setEnabled(False)
-        self.textEdit_3.setStyleSheet("border: none;")
-        self.textEdit_3.setObjectName("textEdit_3")
-        self.horizontalLayout.addWidget(self.textEdit_3)
+        self.lgg_balance.setFont(font)
+        self.lgg_balance.setStyleSheet("")
+        self.lgg_balance.setObjectName("lgg_balance")
+        self.horizontalLayout.addWidget(self.lgg_balance)
+        self.lgg_gambles = QtWidgets.QTextEdit(parent=Form)
+        self.lgg_gambles.setEnabled(False)
+        self.lgg_gambles.setStyleSheet("")
+        self.lgg_gambles.setObjectName("lgg_gambles")
+        self.horizontalLayout.addWidget(self.lgg_gambles)
+        self.lgg_wins = QtWidgets.QTextEdit(parent=Form)
+        self.lgg_wins.setEnabled(False)
+        self.lgg_wins.setStyleSheet("")
+        self.lgg_wins.setObjectName("lgg_wins")
+        self.horizontalLayout.addWidget(self.lgg_wins)
         self.verticalLayout.addLayout(self.horizontalLayout)
-        self.textEdit_4 = QtWidgets.QTextEdit(parent=Form)
-        self.textEdit_4.setEnabled(False)
+        self.gambling_status = QtWidgets.QTextEdit(parent=Form)
+        self.gambling_status.setEnabled(False)
         font = QtGui.QFont()
         font.setKerning(True)
-        self.textEdit_4.setFont(font)
-        self.textEdit_4.setStyleSheet("border: none;")
-        self.textEdit_4.setObjectName("textEdit_4")
-        self.verticalLayout.addWidget(self.textEdit_4)
-        self.pushButton = QtWidgets.QPushButton(parent=Form)
-        self.pushButton.setStyleSheet("border: none;")
-        self.pushButton.setObjectName("pushButton")
-        self.verticalLayout.addWidget(self.pushButton)
-        self.pushButton_2 = QtWidgets.QPushButton(parent=Form)
-        self.pushButton_2.setStyleSheet("border: none;")
-        self.pushButton_2.setObjectName("pushButton_2")
-        self.verticalLayout.addWidget(self.pushButton_2)
+        self.gambling_status.setFont(font)
+        self.gambling_status.setStyleSheet("")
+        self.gambling_status.setObjectName("gambling_status")
+        self.verticalLayout.addWidget(self.gambling_status)
+        self.gamble_button = QtWidgets.QPushButton(parent=Form)
+        self.gamble_button.setStyleSheet("")
+        self.gamble_button.setObjectName("gamble_button")
+        self.verticalLayout.addWidget(self.gamble_button)
+        self.work_button = QtWidgets.QPushButton(parent=Form)
+        self.work_button.setStyleSheet("")
+        self.work_button.setObjectName("work_button")
+        self.verticalLayout.addWidget(self.work_button)
 
         self.retranslateUi(Form)
         QtCore.QMetaObject.connectSlotsByName(Form)
@@ -62,25 +61,25 @@ class Ui_Form(object):
     def retranslateUi(self, Form):
         _translate = QtCore.QCoreApplication.translate
         Form.setWindowTitle(_translate("Form", "Let\'s Go Gambling!"))
-        self.textEdit.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+        self.lgg_balance.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
 "p, li { white-space: pre-wrap; }\n"
 "</style></head><body style=\" font-family:\'MS Shell Dlg 2\'; font-size:8.25pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Your balance is $</p></body></html>"))
-        self.textEdit_2.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+        self.lgg_gambles.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
 "p, li { white-space: pre-wrap; }\n"
 "</style></head><body style=\" font-family:\'MS Shell Dlg 2\'; font-size:8.25pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">You have gambled  times</p></body></html>"))
-        self.textEdit_3.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+        self.lgg_wins.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
 "p, li { white-space: pre-wrap; }\n"
 "</style></head><body style=\" font-family:\'MS Shell Dlg 2\'; font-size:8.25pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:7.8pt;\">You have won  times</span></p></body></html>"))
-        self.textEdit_4.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+        self.gambling_status.setHtml(_translate("Form", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
 "p, li { white-space: pre-wrap; }\n"
 "</style></head><body style=\" font-family:\'MS Shell Dlg 2\'; font-size:8.25pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:7.8pt;\">You have not gambled yet! When you gamble, this text box will show if you won or lost.</span></p></body></html>"))
-        self.pushButton.setText(_translate("Form", "Gamble for 5 dollars!"))
-        self.pushButton_2.setText(_translate("Form", "Work for 5 seconds"))
+        self.gamble_button.setText(_translate("Form", "Gamble for 5 dollars!"))
+        self.work_button.setText(_translate("Form", "Work for 5 seconds"))
