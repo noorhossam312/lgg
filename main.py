@@ -1,5 +1,6 @@
 from PyQt6.QtWidgets import QWidget, QApplication
 from PyQt6.QtCore import QTimer
+from PyQt6.QtGui import QIcon
 from dotenv import load_dotenv
 from ui_form import Ui_Form
 import sys
@@ -17,11 +18,10 @@ class MainWindow(QWidget):
         super().__init__()
         self.ui = Ui_Form()
         self.ui.setupUi(self)
+        self.setWindowIcon(QIcon("icon.ico"))
         self.ui.pushButton.clicked.connect(self.gamble)
         self.ui.pushButton_2.clicked.connect(self.work)
-        self.ui.textEdit.setText(f"Your balance is ${balance}")
-        self.ui.textEdit_2.setText(f"You have gambled {gambles} times.")
-        self.ui.textEdit_3.setText(f"You have won {wins} times.")
+        self.update_ui()
 
     def gamble(self):
         global balance
