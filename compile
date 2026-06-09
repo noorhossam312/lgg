@@ -1,0 +1,2 @@
+#!/bin/bash
+pyinstaller --onefile --windowed --add-data "stats.lgg:." --add-data "ui_form.py:." -i icon.ico main.py
